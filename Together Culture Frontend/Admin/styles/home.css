@@ -1,0 +1,507 @@
+.ccontainer {
+  overflow: hidden;
+}
+
+.main-div {
+  height: 100vh;
+  padding-bottom: 40px;
+  overflow-y: scroll !important;
+}
+
+.home-header {
+  width: 100%;
+  height: 100px;
+  background: #d6e1ee;
+  margin-top: 10px;
+  border-radius: 10px;
+  padding: 5px 30px;
+
+  .search-bar {
+    display: flex;
+    align-items: center;
+    width: 650px;
+    margin: 20px auto;
+    border: 1px solid #ccc;
+    border-radius: 25px;
+    padding: 5px 10px;
+    background-color: #f9f9f9;
+  }
+
+  .search-input {
+    border: none;
+    outline: none;
+    flex: 1;
+    padding: 10px;
+    background: transparent;
+    font-weight: 500;
+    font-size: 17px;
+  }
+
+  .search-button {
+    border: none;
+    background: none;
+    cursor: pointer;
+    font-size: 1.2rem;
+    color: #555;
+  }
+}
+
+.admin-div {
+  width: 100%;
+  height: 250px;
+  background: #d6e1ee;
+  margin-top: 20px;
+  border-radius: 10px;
+  padding: 20px 30px;
+}
+
+.box {
+  background: var(--black-color);
+  padding: 20px;
+  width: 350px;
+  margin-left: 12px;
+  border-radius: 20px;
+}
+
+.membership-div {
+  width: 100%;
+  height: 310px;
+  background: #d6e1ee;
+  margin-top: 20px;
+  border-radius: 10px;
+  padding: 20px 30px;
+}
+
+.progress-container {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  padding-right: 20px;
+  padding-left: 20px;
+  margin-top: 5%;
+
+}
+
+.card-div {
+  position: relative;
+  margin-left: 50px;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.circular-progress {
+  width: 150px;
+  height: 150px;
+  position: relative;
+  cursor: pointer;
+  border-radius: 50%;
+  box-shadow: rgba(0, 0, 0, 0.02) 0px 1px 3px 0px, rgba(27, 31, 35, 0.15) 0px 0px 0px 1px;
+}
+
+.progress-circle {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  background: conic-gradient(var(--primary-color) 0deg, #e0e0e0 0deg);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 18px;
+  font-weight: bold;
+  color: #333;
+  position: relative;
+}
+
+.progress-circle::before {
+  content: "";
+  width: 80%;
+  height: 80%;
+  background: white;
+  border-radius: 50%;
+  position: absolute;
+}
+
+.progress-text {
+  position: absolute;
+  font-size: 18px;
+  font-weight: bold;
+  z-index: 1;
+}
+
+.circle {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  background: var(--primary-color);
+  position: relative;
+}
+
+.mask,
+.fill {
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  border-radius: 50%;
+}
+
+.mask {
+  clip: rect(0px, 150px, 150px, 75px);
+}
+
+.fill {
+  clip: rect(0px, 75px, 150px, 0px);
+  background-color: var(--main-bg);
+}
+
+.inside-circle {
+  position: absolute;
+  width: 80%;
+  height: 80%;
+  background: var(--main-bg);
+  border-radius: 50%;
+  top: 10%;
+  left: 10%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 24px;
+  font-weight: bold;
+}
+
+.members-div {
+  margin-top: 10px;
+  border-radius: 10px;
+  padding: 10px 10px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+  height: 100%;
+}
+
+th,
+td {
+  padding: 10px;
+  text-align: left;
+  border-bottom: 1px solid #ddd;
+}
+
+th {
+  background-color: var(--primary-color);
+  color: white;
+}
+
+tr:hover {
+  background-color: #f1f1f1;
+}
+
+.action-btn {
+  padding: 7px 13px;
+  margin-right: 5px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.edit-btn {
+  background-color: var(--black-color);
+  color: white;
+  border-radius: 20px;
+}
+
+.delete-btn {
+  background-color: #e74c3c;
+  color: white;
+  border-radius: 20px;
+}
+
+.event-div {
+  width: 100%;
+  height: 350px;
+  background: #d6e1ee;
+  margin-top: 20px;
+  border-radius: 10px;
+  padding: 20px 30px;
+}
+
+.chart-container {
+  position: relative;
+  width: 100%;
+  height: 270px;
+  background: #d6e1ee;
+  padding: 20px 40px 40px 60px;
+}
+
+/* Y-Axis Labels */
+.y-axis {
+  position: absolute;
+  left: 20px;
+  top: 20px;
+  bottom: 40px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.y-axis span {
+  font-size: 14px;
+}
+
+/* Horizontal Grid Lines */
+.grid-lines {
+  position: absolute;
+  top: 30px;
+  left: 60px;
+  right: 40px;
+  bottom: 40px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  pointer-events: none;
+}
+
+.grid-line {
+  width: 100%;
+  height: 1px;
+  background-color: var(--black-color);
+  opacity: 0.3;
+}
+
+/* Bar Chart Section */
+.bar-chart {
+  display: flex;
+  justify-content: space-around;
+  align-items: flex-end;
+  height: 100%;
+}
+
+.bar {
+  width: 80px;
+  background-color: var(--primary-color);
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+  transition: height 0.3s ease-in-out;
+  margin-left: 20px;
+}
+
+.bar span {
+  color: #fff;
+  font-weight: bold;
+  padding: 5px;
+}
+
+/* X-Axis Labels */
+.x-axis {
+  display: flex;
+  justify-content: space-around;
+  margin-top: 10px;
+}
+
+.x-axis span {
+  width: 60px;
+  text-align: center;
+  font-weight: bold;
+}
+
+.box1{
+  border-bottom: 4px solid #04b9d1;
+}
+.box2{
+  border-top: 4px solid #d4e914;
+}
+.box3{
+  border-bottom: 4px solid #d6091a;
+}
+.box4{
+  border-top: 4px solid #eb05eb;
+}
+.box5{
+  border-bottom: 4px solid #505ee0;
+}
+.modal {
+  display: none;
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  width: 80%;
+  height: 90%;
+  transform: translate(-50%, -50%);
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: rgba(149, 157, 165, 0.2) 0px 8px 24px;
+
+  #eventText {
+    border: 1px solid #b8b8b8;
+    border-radius: 5px;
+    padding: 8px;
+    color: var(--black-color);
+    width: 80%;
+
+  }
+
+  .close-btn {
+    cursor: pointer;
+    float: right;
+    font-size: 30px;
+    margin-top: -10px;
+  }
+
+  .form-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+  }
+
+  .form-group {
+    /* Two-column layout */
+    margin-bottom: 10px;
+    position: relative;
+  }
+
+  label {
+    font-weight: normal;
+    display: block;
+    text-align: center;
+  }
+
+  .form-control,
+  select {
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+    border: 1px solid #b8b8b8;
+    font-size: 14px;
+    border-radius: 10px;
+    text-align: center;
+  }
+
+  .password-container {
+    position: relative;
+  }
+
+  .toggle-password {
+    position: absolute;
+    right: 10px;
+    top: 50px;
+    transform: translateY(-50%);
+    cursor: pointer;
+  }
+
+  button {
+    width: 100%;
+  }
+
+  .nomeber {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 10%;
+
+    h5 {
+      font-size: 18px;
+      font-weight: normal;
+      color: var(--primary-color);
+    }
+  }
+
+  .btn-div {
+    margin-top: 10%;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 8px;
+  }
+}
+
+.delete-btn {
+  background: #e74c3c;
+  color: #f1f1f1;
+  border-radius: 20px;
+}
+
+.Editmodal {
+  width: 30%;
+  height: 72%;
+}
+
+.toggle-container {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 14px !important;
+}
+
+/* Toggle Label */
+.toggle-label {
+  font-weight: normal;
+}
+
+/* Toggle Switch */
+.toggle-switch {
+  position: relative;
+  display: block;
+  width: 50px;
+  height: 25px;
+  margin-top: 10px;
+  transform: translateX(150px);
+}
+
+.toggle-switch input {
+  opacity: 0;
+  width: 0;
+  height: 0;
+}
+
+.slider {
+  position: absolute;
+  cursor: pointer;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: #ccc;
+  transition: 0.4s;
+  border-radius: 25px;
+}
+
+.slider:before {
+  position: absolute;
+  content: "";
+  height: 18px;
+  width: 18px;
+  left: 4px;
+  bottom: 3px;
+  background-color: white;
+  transition: 0.4s;
+  border-radius: 50%;
+}
+
+input:checked+.slider {
+  background-color: #4CAF50;
+}
+
+input:checked+.slider:before {
+  transform: translateX(24px);
+}
+
+/* Status Label */
+.status-label {
+  font-weight: bold;
+  color: #4CAF50;
+}
+
+input:not(:checked)~.status-label {
+  color: red;
+}
+

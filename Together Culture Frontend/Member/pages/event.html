@@ -1,0 +1,70 @@
+<div class="ccontainer main-div">
+    <div class="home-header cd-flex cflex-row cjustify-between calign-center">
+        <div class="search-div cd-flex cflex-row cjustify-between calign-center">
+            <div class="search-bar">
+                <button class="search-button">
+                    <i class="bi bi-search"></i>
+                </button>
+                <input type="text" placeholder="Search..." class="search-input">
+            </div>
+            <a href="" class="cml-4"><i class="bi bi-filter cfs-3 ctext-dark ctext-semibold"></i></a>
+        </div>
+        <div class="icon-div">
+            <a href=""><i class="bi bi-bell cfs-4 ctext-dark"></i></a>
+            <img src="/Assets/user.png" height="40px" width="40px" alt="">
+        </div>
+    </div>
+
+    <div class="dash-event-div">
+        <div class="dash-event-first-div">
+            <h1 class="cfs-5 ctext-dark ctext-semibold cmb-5">Schedule</h1>
+            <p style="margin-top: -20px; font-style: italic;font-size: 12px;">Click on a date to create a schedule and
+                add an event.</p>
+            <div class="calendar-container">
+                <div class="controls">
+                    <select id="month"></select>
+                    <select id="year"></select>
+                </div>
+                <div class="day-names">
+                    <div>Sun</div>
+                    <div>Mon</div>
+                    <div>Tue</div>
+                    <div>Wed</div>
+                    <div>Thu</div>
+                    <div>Fri</div>
+                    <div>Sat</div>
+                </div>
+                <div class="calendar" id="calendar"></div>
+            </div>
+
+            <div class="modal" id="eventModal">
+                <span class="close-btn" onclick="closeModal()">&times;</span>
+                <h2 class="cfs-6 ctext-dark ctext-normal cml-2 cmb-5">Add Event</h2>
+                <input type="text" id="eventText" placeholder="Event title">
+                <button onclick="saveEvent()">Save</button>
+                <!-- <button class="cancel" onclick="closeModal()">Cancel</button> -->
+            </div>
+            <div class="past-div-container">
+                <h1 class="cfs-5 ctext-dark ctext-semibold cmb-5">Past Events</h1>
+                <div id="pastevents" class="past-list"></div>
+            </div>
+        </div>
+        <div class="dash-event-sec-div">
+            <div class="upcoming-event-div-container">
+                <h1 class="cfs-5 ctext-dark ctext-semibold cmb-5">Upcoming Events</h1>
+                <div id="upcomingevents" class="past-list"></div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<dialog id="popupDialog">
+    <div class="dialog-content">
+      <h3>Culture</h3>
+      <p id="dialogText">This is a popup.</p>
+      <div class="dialog-buttons">
+        <button id="okButton" class="ok-btn">OK</button>
+        <button id="closeButton" class="close-btn">Cancel</button>
+      </div>
+    </div>
+  </dialog>

@@ -1,0 +1,84 @@
+.ccontainer {
+  overflow: hidden;
+}
+
+.main-div {
+  height: 100vh;
+  padding-bottom: 40px;
+  overflow-y: scroll !important;
+}
+
+.settings-div {
+  background: var(--main-bg);
+  border-radius: 10px;
+  padding: 30px 30px;
+  margin-bottom: 4%;
+  margin-top: 2%;
+
+  h2 {
+    border: 1px solid var(--black-color);
+    display: inline;
+    padding: 5px 20px;
+    border-radius: 20px;
+  }
+}
+
+.switch-container {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 25px;
+}
+
+.switch-label {
+  font-size: 16px;
+  font-weight: 500;
+  width: 200px;
+}
+
+.switch {
+  position: relative;
+  display: inline-block;
+  width: 60px;
+  height: 34px;
+}
+
+/* Hide default checkbox */
+.switch input {
+  opacity: 0;
+  width: 0;
+  height: 0;
+}
+
+/* Slider Style */
+.slider {
+  position: absolute;
+  cursor: pointer;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: #ccc;
+  transition: 0.4s;
+  border-radius: 34px;
+}
+
+.slider:before {
+  position: absolute;
+  content: "";
+  height: 26px;
+  width: 26px;
+  left: 4px;
+  bottom: 4px;
+  background-color: white;
+  transition: 0.4s;
+  border-radius: 50%;
+}
+
+input:checked+.slider {
+  background-color: #4CAF50;
+}
+
+input:checked+.slider:before {
+  transform: translateX(26px);
+}

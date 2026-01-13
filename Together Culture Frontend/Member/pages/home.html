@@ -1,0 +1,99 @@
+<div class="ccontainer main-div">
+    <div class="home-header cd-flex cflex-row cjustify-between calign-center">
+        <div class="search-div cd-flex cflex-row cjustify-between calign-center">
+            <div class="search-bar">
+                <button class="search-button">
+                    <i class="bi bi-search"></i>
+                </button>
+                <input type="text" placeholder="Search..." class="search-input">
+            </div>
+            <a href="" class="cml-4"><i class="bi bi-filter cfs-3 ctext-dark ctext-semibold"></i></a>
+        </div>
+        <div class="icon-div">
+            <a href=""><i class="bi bi-bell cfs-4 ctext-dark"></i></a>
+            <img src="/Assets/user.png" height="40px" width="40px" alt="">
+        </div>
+    </div>
+    <div class="cml-9 cmt-8">
+        <h2 id="userName" class="cfs-4 ctext-dark-bg ctext-semibold">Welcome, Guest!</h2>
+        <p class="cml-2 ctext-dark cfs-7" style="margin-top: -5px;">Manage your dash board</p>
+    </div>
+    <div class="mem-dash-div">
+        <div class="first-div">
+            <div class="benefit-div">
+                <div class="g-benefits-div">
+                    <div class="benefits">
+                        <h5 class="cfs-7 ctext-dark-bg ctext-semibold">Benefits</h5>
+                        <div class="circle-div">
+                            <div class="circle"></div><span class="cfs-7 ctext-dark-bg ctext-semibold">used</span>
+                        </div>
+                    </div>
+                    <div class="percent-div">
+                        <h1 class="ctext-semibold cfs-4" id="usedcount">0%</h1>
+                    </div>
+                </div>
+                <div class="sec-g-benefits-div">
+                    <div class="first-half-div">
+                        <div class="img-div">
+                            <img src="/Assets/icons/events.png" alt="">
+                        </div>
+                        <div class="text-div">
+                            <h1 class="cfs-5 ctext-center ctext-semibold" style="color: #074086;">0/5</h1>
+                            <p class="cfs-7 ctext-center" style="margin-top: -10px;">Attended Event</p>
+                        </div>
+                    </div>
+                    <div class="sec-half-div">
+                        <div class="img-div">
+                            <img src="/Assets/icons/module.png" alt="">
+                        </div>
+                        <div class="text-div">
+                            <h1 class="cfs-5 ctext-center ctext-semibold" style="color: #074086;">0/5</h1>
+                            <p class="cfs-7 ctext-center" style="margin-top: -10px;">Completed Module</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="user-list-container">
+                <h3 class="cfs-5 ctext-semibold">Other Community Members</h3>
+                <div id="userList" class="user-list"></div>
+            </div>
+        </div>
+        <div class="second-div">
+            <div class="event-div">
+                <h2 class="cfs-5 ctext-semibold ctext-dark">Events Attended</h2>
+
+                <div class="chart-container">
+                    <!-- Y-Axis Labels -->
+                    <div class="y-axis">
+                        <span>100%</span>
+                        <span>50%</span>
+                        <span>0%</span>
+                    </div>
+
+                    <!-- Horizontal Grid Lines -->
+                    <div class="grid-lines">
+                        <div class="grid-line"></div>
+                        <div class="grid-line"></div>
+                        <div class="grid-line"></div>
+                    </div>
+
+                    <!-- Bar Chart -->
+                    <div class="bar-chart" id="barChart">
+                        <!-- Bars will be dynamically inserted here -->
+                    </div>
+
+                    <!-- X-Axis Labels -->
+                    <div class="x-axis">
+                        <span>Creative Writing</span>
+                        <span>Graphic Design</span>
+                    </div>
+                </div>
+            </div>
+            <div class="payment-div">
+                <h3 class="cfs-6 ctext-semibold cmb-7">Payment Method</h3>
+                <p>Hello, kindly update your payment method since you have a payment scheldue next month </p>
+                <a href="">Update Payment</a>
+            </div>
+        </div>
+    </div>
+</div>

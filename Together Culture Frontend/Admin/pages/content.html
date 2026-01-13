@@ -1,0 +1,105 @@
+<div class="ccontainer main-div">
+    <div class="home-header cd-flex cflex-row cjustify-between calign-center">
+        <div class="search-div cd-flex cflex-row cjustify-between calign-center">
+            <div class="search-bar">
+                <button class="search-button">
+                    <i class="bi bi-search"></i>
+                </button>
+                <input type="text" placeholder="Search..." class="search-input">
+            </div>
+            <a href="" class="cml-4"><i class="bi bi-filter cfs-3 ctext-dark ctext-semibold"></i></a>
+        </div>
+        <div class="icon-div">
+            <a href=""><i class="bi bi-bell cfs-4 ctext-dark"></i></a>
+        </div>
+    </div>
+    <div class="contents-div">
+        <div class="cd-flex cflex-row cjustify-between calign-center">
+            <h2 class="cfs-4 ctext-semibold ctext-dark">Manage Content Module</h2>
+            <a onclick="openModal()"><i class="bi bi-plus cfs-5"></i>New Module</a>
+        </div>
+    </div>
+    <!-- <div class="cw-100 cpl-6">
+        <select id="interest">
+            <option value="">Select Interest</option>
+            <option value="Tech">Caring</option>
+            <option value="Sports">Sharing</option>
+            <option value="Music">Experiencing</option>
+            <option value="Gaming">Working</option>
+        </select>
+    </div> -->
+    <div class="table-div">
+        <table>
+            <thead>
+                <tr>
+                    <th>Number Of Module</th>
+                    <th>Name Of Module</th>
+                    <th>Created</th>
+                    <th>Interest</th>
+                    <th>Actions</th>
+                </tr>
+            </thead>
+            <tbody id="contentTableBody">
+                <!-- Dynamic Content Will Be Injected Here -->
+            </tbody>
+        </table>
+    </div>
+</div>
+
+<div class="modal" id="modModal">
+    <span class="close-btn" onclick="closeModal()">&times;</span>
+    <h2 class="ctext-center cfs-5 ctext-semibold">New Module</h2>
+    <form id="modForm" class="p-4">
+        <!-- module Name -->
+        <div class="cmb-4">
+            <label class="form-label">Module Name</label>
+            <input type="text" id="modName" class="form-control">
+            <span class="error" id="modNameError"></span>
+        </div>
+
+        <!-- created Date -->
+        <div class="cmb-4">
+            <label class="form-label">Created Date</label>
+            <input type="date" id="modDate" class="form-control">
+            <span class="error" id="modDateError"></span>
+        </div>
+
+
+        <!-- Interest Dropdown -->
+        <div class="cmb-4">
+            <label class="form-label">Interest</label>
+            <select id="modinterest">
+                <option value="">Select Interest</option>
+                <option value="Caring">Caring</option>
+                <option value="Sharing">Sharing</option>
+                <option value="Experiencing">Experiencing</option>
+                <option value="Working">Working</option>
+            </select>
+            <span class="error" id="interestError"></span>
+        </div>
+
+        <!-- module Image Upload -->
+        <div class="cmb-7">
+            <label class="form-label">Module Image</label>
+            <input type="file" id="modImage" class="form-control" accept="image/*">
+            <span class="error" id="modImageError"></span>
+        </div>
+        <!-- Submit Button -->
+        <button type="submit" class="btn-custom cw-100">
+            <span class="btn-text">Register Module</span>
+            <span class="spinner"></span>
+        </button>
+
+    </form>
+</div>
+
+<dialog id="popupDialog">
+    <div class="dialog-content">
+        <h3>Culture</h3>
+        <p id="dialogText">This is a popup.</p>
+        <div class="dialog-buttons">
+            <button id="okButton" class="ok-btn">OK</button>
+            <button id="closeButton" class="close-btn">Cancel</button>
+        </div>
+    </div>
+</dialog>

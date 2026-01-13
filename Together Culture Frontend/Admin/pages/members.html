@@ -1,0 +1,127 @@
+<div class="ccontainer main-div">
+    <div class="home-header cd-flex cflex-row cjustify-between calign-center">
+        <div class="search-div cd-flex cflex-row cjustify-between calign-center">
+            <div class="search-bar">
+                <button class="search-button">
+                    <i class="bi bi-search"></i>
+                </button>
+                <input type="text" placeholder="Search..." class="search-input">
+            </div>
+            <a href="" class="cml-4"><i class="bi bi-filter cfs-3 ctext-dark ctext-semibold"></i></a>
+        </div>
+        <div class="icon-div">
+            <a href=""><i class="bi bi-bell cfs-4 ctext-dark"></i></a>
+        </div>
+    </div>
+   
+    <div class="members-div">
+        <div class="request div">
+            <div class="form-group">
+                <label class="cfs-6">Filter By Interest</label>
+                    <select id="interestfilter">
+                        <option value="">Select Interest</option>
+                        <option value="Caring">Caring</option>
+                        <option value="Sharing">Sharing</option>
+                        <option value="Experiencing">Experiencing</option>
+                        <option value="Working">Working</option>
+                    </select>
+            </div>
+        </div>
+        <div class="add-member-div cd-flex cflex-row cjustify-between calign-center">
+            <h2 class="cfs-4 ctext-semibold ctext-dark">Members</h2>
+            <a class="btn-custom" onclick="openModal()"><i class="bi bi-plus cfs-5"></i>Requests</a>
+        </div>
+        <div class="table-div">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Name</th>
+                        <th>Membership Type</th>
+                        <th>Interest</th>
+                        <th>Actions</th>
+                    </tr>
+                </thead>
+                <tbody id="membersTableBody">
+                    <!-- Dynamic Content Will Be Injected Here -->
+                </tbody>
+            </table>
+        </div>
+
+    </div>
+</div>
+
+
+<div class="modal" id="eventModal">
+    <span class="close-btn" onclick="closeModal()">&times;</span>
+    <h2 class="cfs-6 ctext-center ctext-semibold cmb-4">Member Requests</h2>
+    <div class="table-div">
+        <table>
+            <thead>
+                <tr>
+                    <th>Name</th>
+                    <th>Membership Type</th>
+                    <th>Interest</th>
+                    <th>Actions</th>
+                </tr>
+            </thead>
+            <tbody id="newmembersTableBody">
+                <!-- Dynamic Content Will Be Injected Here -->
+            </tbody>
+        </table>
+        <div class="nomeber" id="memberrequestdiv" style="display: none;">
+            <h5>No membership requests at the moment.</h5>
+        </div>
+    </div>
+</div>
+
+<dialog id="popupDialog">
+    <div class="dialog-content">
+        <h3>Culture</h3>
+        <p id="dialogText">This is a popup.</p>
+        <div class="dialog-buttons">
+            <button id="okButton" class="ok-btn">OK</button>
+            <button id="closeButton" class="close-btn">Cancel</button>
+        </div>
+    </div>
+</dialog>
+
+ <div class="modal Editmodal" id="editModal">
+    <span class="close-btn" onclick="closeEditModal()">&times;</span>
+    <h2 class="cfs-6 ctext-center ctext-semibold cmb-4" id="membername">Edit Member</h2>
+    <div class="request div">
+        <div class="form-group">
+            <label class="cfs-6">Interest</label>
+                <select id="interest">
+                    <option value="">Select Interest</option>
+                    <option value="Caring">Caring</option>
+                    <option value="Sharing">Sharing</option>
+                    <option value="Experiencing">Experiencing</option>
+                    <option value="Working">Working</option>
+                </select>
+                <p class="error" id="interestError"></p>
+        </div>
+        <div class="form-group">
+            <label class="cfs-6">Membership</label>
+            <select id="membership">
+                <option value="">Select Membership</option>
+                <option value="community">Community Member</option>
+                <option value="keyaccess">Key Access Member</option>
+                <option value="creative">Creative Workspace Member</option>
+            </select>
+            <p class="error" id="membershipError"></p>
+        </div>
+        <label class="toggle-container">
+            <span class="toggle-label">Deactivate Member</span>
+            <label class="toggle-switch">
+                <input type="checkbox" id="userToggle" onchange="toggleUserStatus(this)">
+                <span class="slider"></span>
+            </label>
+        </label>
+    </div>
+    <div class="btn-div" id="modalbtnDiv">
+        <!-- <button id="btnmemmodal"  class="btn-custom cw-100 ctext-center" onclick="updateMember(this)">
+            <span class="btn-text">Update member</span>
+            <span class="spinner"></span></button>
+        </button> -->
+    </div>
+</div>

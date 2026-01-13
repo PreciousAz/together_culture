@@ -1,0 +1,180 @@
+<div class="ccontainer main-div" id="mainDiv">
+  <div class="home-header cd-flex cflex-row cjustify-between calign-center">
+    <div class="search-div cd-flex cflex-row cjustify-between calign-center">
+      <div class="search-bar">
+        <button class="search-button">
+          <i class="bi bi-search"></i>
+        </button>
+        <input type="text" placeholder="Search..." class="search-input">
+      </div>
+      <a href="" class="cml-4"><i class="bi bi-filter cfs-3 ctext-dark ctext-semibold"></i></a>
+    </div>
+    <div class="icon-div">
+      <a href=""><i class="bi bi-bell cfs-4 ctext-dark"></i></a>
+    </div>
+  </div>
+  <div class="admin-div">
+    <h2 class="cfs-4 ctext-semibold ctext-dark">Welcome Back, Admin</h2>
+    <div class="box-div cd-flex cflex-row cjustify-between calign-center cpr-2 cmt-8">
+      <div class="box box1">
+        <h3 class="ctext-light cfs-5 ctext-normal">Total Users</h3>
+        <h1 class="cfs-2 ctext-light ctext-semibold cmt-6" id="usernum">0</h1>
+      </div>
+      <div class="box box2">
+        <h3 class="ctext-light cfs-5 ctext-normal">Total Members</h3>
+        <h1 class="cfs-2 ctext-light ctext-semibold cmt-6" id="membernum">0</h1>
+      </div>
+      <div class="box box3">
+        <h3 class="ctext-light cfs-5 ctext-normal">Total Events</h3>
+        <h1 class="cfs-2 ctext-light ctext-semibold cmt-6" id="eventnum">0</h1>
+      </div>
+      <div class="box box4">
+        <h3 class="ctext-light cfs-5 ctext-normal">Total Modules</h3>
+        <h1 class="cfs-2 ctext-light ctext-semibold cmt-6" id="modulenum">0</h1>
+      </div>
+      <div class="box box5">
+        <h3 class="ctext-light cfs-5 ctext-normal">Requests</h3>
+        <h1 class="cfs-2 ctext-light ctext-semibold cmt-6" id="allaccountnum">0</h1>
+      </div>
+    </div>
+  </div>
+  <div class="membership-div">
+    <h2 class="cfs-4 ctext-semibold ctext-dark">Memberships</h2>
+    <div class="progress-container">
+      <div class="card-div">
+        <div class="circular-progress" onclick="updateNumberDivs('community')">
+          <div class="progress-circle" id="progress1">
+            <div class="progress-text">0</div>
+          </div>
+        </div>
+        <!--  <div class="num-div cmt-3 ctext-semibold" id="comnum" style="display: none;">0</div> -->
+        <h2 class="cfs-6 cmt-3 ctext-dark ctext-normal">Community Members</h2>
+      </div>
+
+
+      <div class="card-div">
+        <div class="circular-progress" onclick="updateNumberDivs('keyaccess')">
+          <div class="progress-circle" id="progress2">
+            <div class="progress-text">0</div>
+          </div>
+        </div>
+        <!-- <div class="num-div cmt-3 ctext-semibold" id="keynum" style="display: none;">0</div> -->
+        <h2 class="cfs-6 cmt-3 ctext-dark ctext-normal">Key Access Members</h2>
+      </div>
+
+
+      <div class="card-div">
+        <div class="circular-progress" onclick="updateNumberDivs('creative')">
+          <div class="progress-circle" id="progress3">
+            <div class="progress-text">0</div>
+          </div>
+        </div>
+        <!--  <div class="num-div cmt-3 ctext-semibold" id="crenum" style="display: none;">0</div> -->
+        <h2 class="cfs-6 cmt-3 ctext-dark ctext-normal">Creative Workspace Members</h2>
+      </div>
+
+    </div>
+  </div>
+  <div class="members-div" style="display: none;" id="memberDivhome">
+    <div class="add-member-div cd-flex cflex-row cjustify-between calign-center">
+      <h2 class="cfs-6 ctext-dark" id="catmemeber">Members</h2>
+    </div>
+    <div class="table-div">
+      <table>
+        <thead>
+          <tr>
+            <th>Name</th>
+            <th>Membership Type</th>
+            <th>Interest</th>
+            <th>Actions</th>
+          </tr>
+        </thead>
+        <tbody id="membersTableBody">
+          <!-- Dynamic Content Will Be Injected Here -->
+        </tbody>
+      </table>
+    </div>
+  </div>
+  <div class="event-div" style="display: none;">
+    <!--   <h2 class="cfs-4 ctext-semibold ctext-dark">Event Attendance Over Time</h2> -->
+
+    <div class="chart-container">
+      <!-- Y-Axis Labels -->
+      <!-- <div class="y-axis">
+        <span>100%</span>
+        <span>50%</span>
+        <span>0%</span>
+      </div> -->
+
+      <!-- Horizontal Grid Lines -->
+      <!-- <div class="grid-lines">
+        <div class="grid-line"></div>
+        <div class="grid-line"></div>
+        <div class="grid-line"></div>
+      </div> -->
+
+      <!-- Bar Chart -->
+      <div class="bar-chart" id="barChart">
+        <!-- Bars will be dynamically inserted here -->
+      </div>
+
+      <!-- X-Axis Labels -->
+      <!-- <div class="x-axis">
+        <span class="cfs-6">Event 1</span>
+        <span class="cfs-6">Event 2</span>
+        <span class="cfs-6">Event 3</span>
+        <span class="cfs-6">Event 4</span>
+        <span class="cfs-6">Event 5</span>
+        <span class="cfs-6">Event 6</span>
+      </div> -->
+    </div>
+  </div>
+</div>
+<dialog id="popupDialog">
+  <div class="dialog-content">
+    <h3>Culture</h3>
+    <p id="dialogText">This is a popup.</p>
+    <div class="dialog-buttons">
+      <button id="okButton" class="ok-btn">OK</button>
+      <button id="closeButton" class="close-btn">Cancel</button>
+    </div>
+  </div>
+</dialog>
+
+<div class="modal Editmodal" id="editModal">
+  <span class="close-btn" onclick="closeEditModal()">&times;</span>
+  <h2 class="cfs-6 ctext-center ctext-semibold cmb-4" id="membername">Edit Member</h2>
+  <div class="request div">
+    <div class="form-group">
+      <label class="cfs-7">Interest</label>
+      <select id="interest">
+        <option value="">Select Interest</option>
+        <option value="Caring">Caring</option>
+        <option value="Sharing">Sharing</option>
+        <option value="Experiencing">Experiencing</option>
+        <option value="Working">Working</option>
+      </select>
+      <p class="error" id="interestError"></p>
+    </div>
+    <div class="form-group">
+      <label class="cfs-7">Membership</label>
+      <select id="membership">
+        <option value="">Select Membership</option>
+        <option value="community">Community Member</option>
+        <option value="keyaccess">Key Access Member</option>
+        <option value="creative">Creative Workspace Member</option>
+      </select>
+      <p class="error" id="membershipError"></p>
+    </div>
+    <label class="toggle-container">
+      <span class="toggle-label">Deactivate Member</span>
+      <label class="toggle-switch">
+        <input type="checkbox" id="userToggle" onchange="toggleUserStatus(this)">
+        <span class="slider"></span>
+      </label>
+    </label>
+  </div>
+  <div class="btn-div" id="modalbtnDiv">
+    
+  </div>
+</div>

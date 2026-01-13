@@ -1,0 +1,299 @@
+.ccontainer {
+    overflow: hidden;
+}
+
+.main-div {
+    height: 100vh;
+    padding-bottom: 40px;
+    overflow-y: scroll !important;
+}
+
+.home-header {
+    width: 100%;
+    height: 100px;
+    background: #d6e1ee;
+    margin-top: 10px;
+    border-radius: 10px;
+    padding: 5px 30px;
+
+    .search-bar {
+        display: flex;
+        align-items: center;
+        width: 650px;
+        margin: 20px auto;
+        border: 1px solid #ccc;
+        border-radius: 25px;
+        padding: 5px 10px;
+        background-color: #f9f9f9;
+    }
+
+    .search-input {
+        border: none;
+        outline: none;
+        flex: 1;
+        padding: 10px;
+        background: transparent;
+        font-weight: 500;
+        font-size: 17px;
+    }
+
+    .search-button {
+        border: none;
+        background: none;
+        cursor: pointer;
+        font-size: 1.2rem;
+        color: #555;
+    }
+}
+
+.admin-div {
+    width: 100%;
+    height: 300px;
+    background: #d6e1ee;
+    margin-top: 20px;
+    border-radius: 10px;
+    padding: 20px 30px;
+}
+
+.icon-div {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: row;
+
+    img {
+        border-radius: 50px;
+        margin-left: 30px;
+    }
+}
+
+.dash-event-div {
+    margin-top: 2%;
+    display: flex;
+    height: 100%;
+    width: 100%;
+    flex-direction: row;
+    justify-content: space-between;
+    padding: 2px 30px;
+
+    .dash-event-first-div {
+        width: 48%;
+        height: 100%;
+
+        .calendar-container {
+            margin: 20px auto;
+            padding: 10px;
+            border-radius: 5px;
+            background: #fcfbfb;
+            box-shadow: rgba(14, 63, 126, 0.06) 0px 0px 0px 1px, rgba(42, 51, 70, 0.03) 0px 1px 1px -0.5px, rgba(42, 51, 70, 0.04) 0px 2px 2px -1px, rgba(42, 51, 70, 0.04) 0px 3px 3px -1.5px, rgba(42, 51, 70, 0.03) 0px 5px 5px -2.5px, rgba(42, 51, 70, 0.03) 0px 10px 10px -5px, rgba(42, 51, 70, 0.03) 0px 24px 24px -8px;
+        }
+
+        .controls {
+            margin-top: 15px;
+            margin-bottom: 40px;
+        }
+
+        select {
+            padding: 5px 20px;
+            margin-right: 10px;
+            border-radius: 5px;
+        }
+
+        .calendar {
+            display: grid;
+            grid-template-columns: repeat(7, 1fr);
+            gap: 5px;
+        }
+
+        .day-names {
+            display: grid;
+            grid-template-columns: repeat(7, 1fr);
+            gap: 30px;
+            font-weight: 500;
+            margin-bottom: 10px;
+        }
+
+        .day {
+            padding: 10px;
+            border: 1px solid #ddd;
+            cursor: pointer;
+            position: relative;
+            border-radius: 7px;
+        }
+
+        .day.disabled {
+            background: #ccc;
+            color: #666;
+            pointer-events: none;
+        }
+
+        .day:hover {
+            background-color: #f0f0f0;
+        }
+
+        .event {
+            background-color: var(--primary-color);
+            color: white;
+            font-size: 12px;
+            padding: 3px;
+            border-radius: 3px;
+            margin-top: 5px;
+        }
+
+        .remove-btn {
+            position: absolute;
+            top: -5px;
+            right: -5px;
+            background: red;
+            color: white;
+            border: none;
+            font-size: 10px;
+            width: 15px;
+            height: 15px;
+            cursor: pointer;
+            border-radius: 50%;
+        }
+
+        .modal {
+            display: none;
+            position: fixed;
+            top: 50%;
+            left: 50%;
+            width: 450px;
+            height: 150px;
+            transform: translate(-50%, -50%);
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: rgba(6, 24, 44, 0.4) 0px 0px 0px 2px, rgba(6, 24, 44, 0.65) 0px 4px 6px -1px, rgba(255, 255, 255, 0.08) 0px 1px 0px inset;
+
+            #eventText {
+                border: 1px solid #b8b8b8;
+                border-radius: 5px;
+                padding: 8px;
+                color: var(--black-color);
+                width: 80%;
+
+            }
+
+            .close-btn {
+                cursor: pointer;
+                float: right;
+                font-size: 30px;
+                margin-top: -10px;
+            }
+
+            button {
+                padding: 8px 15px;
+                background: var(--black-color);
+                color: var(--white-color);
+                border-radius: 5px;
+                box-shadow: none;
+                border: none;
+                transition: 0.9s all;
+            }
+
+            button:hover {
+                border: 1px solid var(--white-color);
+            }
+        }
+
+        .past-div-container {
+            margin-top: 8%;
+        }
+    }
+
+    .dash-event-sec-div {
+        width: 48%;
+        height: 100%;
+
+        .upcoming-event-div-container {
+            padding-left: 20px;
+            padding-right: 20px;
+        }
+    }
+
+    .past-list {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .past-card {
+        display: flex;
+        align-items: center;
+        border-radius: 8px;
+        text-align: left;
+        margin-bottom: 20px;
+    }
+
+    .past-card img {
+        width: 150px;
+        height: 200px;
+        border-radius: 5px;
+        object-fit: cover;
+        margin-right: 10px;
+    }
+
+    .event-info {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .event-info h3 {
+        margin: 0;
+        font-size: 14px;
+        color: var(--black-color);
+        font-weight: 600;
+    }
+
+    .event-info p {
+        margin: 5px 0 0;
+        color: var(--black-color);
+        font-size: 14px;
+    }
+
+    .event-info span {
+        margin: 5px 0 0;
+        color: var(--black-color);
+        font-size: 14px;
+        border: 1px solid var(--primary-color);
+        padding: 7px 20px;
+    }
+
+    .btn-div {
+        margin-top: 10px;
+
+        .book {
+            background: var(--black-color);
+            margin-right: 10px;
+            color: var(--white-color);
+            border-radius: 50px;
+            border: none;
+            padding: 5px 20px;
+            transition: 0.9s all;
+        }
+
+        .book:hover {
+            background: transparent;
+            color: var(--black-color);
+            border: 1px solid var(--black-color);
+        }
+
+        .details {
+            border: 1px solid var(--black-color);
+            background-color: transparent;
+            margin-right: 10px;
+            color: var(--black-color);
+            border-radius: 50px;
+            padding: 5px 20px;
+            transition: 0.9s all;
+        }
+
+        .details:hover {
+            background: var(--black-color);
+            color: var(--white-color);
+            border: none;
+        }
+    }
+
+}

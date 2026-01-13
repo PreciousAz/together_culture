@@ -1,0 +1,58 @@
+<div class="ccontainer main-div">
+    <div class="home-header cd-flex cflex-row cjustify-between calign-center">
+        <div class="search-div cd-flex cflex-row cjustify-between calign-center">
+            <div class="search-bar">
+                <button class="search-button">
+                    <i class="bi bi-search"></i>
+                </button>
+                <input type="text" placeholder="Search..." class="search-input">
+            </div>
+            <a href="" class="cml-4"><i class="bi bi-filter cfs-3 ctext-dark ctext-semibold"></i></a>
+        </div>
+        <div class="icon-div">
+            <a href=""><i class="bi bi-bell cfs-4 ctext-dark"></i></a>
+            <img src="/Assets/user.png" height="40px" width="40px" alt="">
+        </div>
+    </div>
+
+    <div class="dash-content-div">
+        <div class="mod1">
+            <h2>Modulus</h2>
+        </div>
+
+        <div class="upcoming-event-div-container">
+            <div id="modulus" class="modulus-list"></div>
+        </div>
+    </div>
+</div>
+
+<div class="modal" id="eventModal">
+    <span class="close-btn" onclick="closeModal()">&times;</span>
+    <h2 class="cfs-6 ctext-center ctext-semibold cmb-4">Send a request to become a member</h2>
+    <div class="request div">
+        <div class="form-group">
+            <label class="cfs-6">Interest</label>
+                <select id="interest">
+                    <option value="">Select Interest</option>
+                    <option value="Caring">Caring</option>
+                    <option value="Sharing">Sharing</option>
+                    <option value="Experiencing">Experiencing</option>
+                    <option value="Working">Working</option>
+                </select>
+                <p class="error" id="interestError"></p>
+        </div>
+        <div class="form-group">
+            <label class="cfs-6">Membership</label>
+            <select id="membership">
+                <option value="">Select Membership</option>
+                <option value="Community">Community Member</option>
+                <option value="Keyaccess">Key Access Member</option>
+                <option value="Creative">Creative Workspace Member</option>
+            </select>
+            <p class="error" id="membershipError"></p>
+        </div>
+    </div>
+    <div class="btn-div">
+        <a  class="btn-custom" onclick="sendRequest()">Send Request</a>
+    </div>
+</div>

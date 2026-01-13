@@ -1,0 +1,140 @@
+<div class="ccontainer main-div">
+    <div class="home-header cd-flex cflex-row cjustify-between calign-center">
+        <div class="search-div cd-flex cflex-row cjustify-between calign-center">
+            <div class="search-bar">
+                <button class="search-button">
+                    <i class="bi bi-search"></i>
+                </button>
+                <input type="text" placeholder="Search..." class="search-input">
+            </div>
+            <a href="" class="cml-4"><i class="bi bi-filter cfs-3 ctext-dark ctext-semibold"></i></a>
+        </div>
+        <div class="icon-div">
+            <a href=""><i class="bi bi-bell cfs-4 ctext-dark"></i></a>
+            <img src="/Assets/user.png" height="40px" width="40px" alt="">
+        </div>
+    </div>
+    <div class="user-main-body-div">
+        <div class="cmt-8">
+            <h2 id="userName" class="cfs-4 ctext-dark-bg ctext-semibold">Welcome, Guest!</h2>
+            <p class="ctext-dark cfs-7" style="margin-top: -5px;">Explore our community and discover new
+                skills.<br>Ready to take your creative journey to the next level?</p>
+        </div>
+        <div class="complet-div-container">
+            <div class="text-div-container">
+                <h2 id="textpercent2">50% 
+                </h2>
+                <p>of your profile <br>completed</p>
+            </div>
+            <div class="progress-div-container">
+                <div class="progress-container" id="progressContainer">
+                    <div class="progress-bar" id="progressBar"></div>
+                </div>
+                <h5 class="cfs-6 ctext-semibold ctext-dark-bg cmb-5">Complete your profile to unlock more benefits</h5>
+                <p class="cfs-6 ctext-dark cmb-4">Unleash your creative potential with access to<br>exclusive events and
+                    workships. Learn from<br>industry experts and connect with others.</p>
+                <div class="btn-div-container">
+                    <a class="btn-custom" href="/MemberRequest/request.html" id="memberText">Become a member</a>
+                    <span class="cfs-7">Why is this important <i class="bi bi-info-circle cml-4"></i></span>
+                </div>
+            </div>
+        </div>
+        <div class="access-div-contanier">
+            <div class="access-div">
+                <div class="img-div-container">
+                    <img src="/Assets/icons/Vector.png" width="20px" height="20px" alt="">
+                </div>
+                <div class="access">
+                    <h5 class="cfs-6 ctext-semibold ctext-light cmb-5">Access a Library of Premium Courses</h5>
+                    <p class="cfs-6 ctext-light cmb-7">Enjoy and gain access to any of our exclusive courses when
+                        you<br>become a member</p>
+                    <div class="access-btn-div-container">
+                        <a  class="btn-custom" id="accessText" href="/MemberRequest/request.html">Get Access</a>
+                        <a href="" class="learn-more">Leran More</a>
+                    </div>
+                </div>
+            </div>
+            <div class="connect-div">
+                <div class="img-div-container">
+                    <img src="/Assets/icons/pp.png" alt="">
+                </div>
+                <h6 class="cfs-7 ctext-dark cmb-3 cmt-4 ctext-center">Connect with experts and get personalized feedback
+                </h6>
+                <a href="" class="btn-custom">Connect</a>
+            </div>
+        </div>
+    </div>
+
+</div>
+
+<!-- <div class="modal" id="eventModal">
+    <span class="close-btn" onclick="closeModal()">&times;</span>
+    <h2 class="cfs-6 ctext-center ctext-semibold cmb-4">Send a request to become a member</h2>
+    <div class="requestdiv">
+        <div class="card basic">
+            <h2>Community Members (Basic Tier)</h2>
+            <ul>
+                <li><strong>Resource Library –</strong> Digital access to templates, guides, and tools.</li>
+                <li><strong>Mentorship –</strong> 1:1 leadership meetings with professionals.</li>
+                <li><strong>Discount Programs –</strong> Exclusive discounts with local businesses.</li>
+                <li><strong>Impact Measurement Tools –</strong> Learn to measure social and environmental impact.</li>
+            </ul>
+            <button class="select-btn">Select Plan</button>
+        </div>
+
+        <div class="card mid">
+            <h2>Key Access Members (Mid Tier)</h2>
+            <ul>
+                <li><strong>Creative Workshops –</strong> Capacity-building sessions.</li>
+                <li><strong>Community Market –</strong> Sell and promote work at reduced fees.</li>
+                <li><strong>Collaborative Projects –</strong> First access to paid projects.</li>
+            </ul>
+            <button class="select-btn">Select Plan</button>
+        </div>
+
+        <div class="card premium">
+            <h2>Creative Workspace Members (Premium Tier)</h2>
+            <ul>
+                <li><strong>Coworking Space –</strong> Monthly workspace credits.</li>
+                <li><strong>Tools Lending Library –</strong> Access expensive tools affordably.</li>
+                <li><strong>Professional Development Fund –</strong> Apply for microgrants.</li>
+            </ul>
+            <button class="select-btn">Select Plan</button>
+        </div>
+    </div>
+    <div class="btn-div">
+        <a  class="btn-custom" onclick="sendRequest()">Send Request</a>
+    </div>
+</div>
+ -->
+
+<!-- <div class="modal" id="eventModal">
+    <span class="close-btn" onclick="closeModal()">&times;</span>
+    <h2 class="cfs-6 ctext-center ctext-semibold cmb-4">Send a request to become a member</h2>
+    <div class="request div">
+        <div class="form-group">
+            <label class="cfs-6">Interest</label>
+                <select id="interest">
+                    <option value="">Select Interest</option>
+                    <option value="Caring">Caring</option>
+                    <option value="Sharing">Sharing</option>
+                    <option value="Experiencing">Experiencing</option>
+                    <option value="Working">Working</option>
+                </select>
+                <p class="error" id="interestError"></p>
+        </div>
+        <div class="form-group">
+            <label class="cfs-6">Membership</label>
+            <select id="membership">
+                <option value="">Select Membership</option>
+                <option value="Community">Community Member</option>
+                <option value="Keyaccess">Key Access Member</option>
+                <option value="Creative">Creative Workspace Member</option>
+            </select>
+            <p class="error" id="membershipError"></p>
+        </div>
+    </div>
+    <div class="btn-div">
+        <a  class="btn-custom" onclick="sendRequest()">Send Request</a>
+    </div>
+</div> -->

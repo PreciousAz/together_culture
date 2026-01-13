@@ -1,0 +1,48 @@
+<div class="ccontainer main-div">
+    <div class="home-header cd-flex cflex-row cjustify-between calign-center">
+        <div class="search-div cd-flex cflex-row cjustify-between calign-center">
+            <div class="search-bar">
+                <button class="search-button">
+                    <i class="bi bi-search"></i>
+                </button>
+                <input type="text" placeholder="Search..." class="search-input">
+            </div>
+            <a href="" class="cml-4"><i class="bi bi-filter cfs-3 ctext-dark ctext-semibold"></i></a>
+        </div>
+        <div class="icon-div">
+            <a href=""><i class="bi bi-bell cfs-4 ctext-dark"></i></a>
+        </div>
+    </div>
+    <div class="members-div">
+        <div class="add-member-div cd-flex cflex-row cjustify-between calign-center">
+            <h2 class="cfs-4 ctext-semibold ctext-dark">Event Bookings</h2>
+        </div>
+        <div class="table-div">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Name</th>
+                        <th>Event Name</th>
+                        <th>Organizer</th>
+                        <th>Date</th>
+                    </tr>
+                </thead>
+                <tbody id="bookingTableBody">
+                    <!-- Dynamic Content Will Be Injected Here -->
+                </tbody>
+            </table>
+        </div>
+
+    </div>
+</div>
+
+<dialog id="popupDialog">
+    <div class="dialog-content">
+        <h3>Culture</h3>
+        <p id="dialogText">This is a popup.</p>
+        <div class="dialog-buttons">
+            <button id="okButton" class="ok-btn">OK</button>
+            <button id="closeButton" class="close-btn">Cancel</button>
+        </div>
+    </div>
+</dialog>

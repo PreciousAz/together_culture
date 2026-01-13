@@ -1,0 +1,349 @@
+.ccontainer {
+  overflow: hidden;
+}
+
+.main-div {
+  height: 100vh;
+  padding-bottom: 40px;
+  overflow-y: scroll !important;
+}
+
+.home-header {
+  width: 100%;
+  height: 100px;
+  background: #d6e1ee;
+  margin-top: 10px;
+  border-radius: 10px;
+  padding: 5px 30px;
+
+  .search-bar {
+    display: flex;
+    align-items: center;
+    width: 650px;
+    margin: 20px auto;
+    border: 1px solid #ccc;
+    border-radius: 25px;
+    padding: 5px 10px;
+    background-color: #f9f9f9;
+  }
+
+  .search-input {
+    border: none;
+    outline: none;
+    flex: 1;
+    padding: 10px;
+    background: transparent;
+    font-weight: 500;
+    font-size: 17px;
+  }
+
+  .search-button {
+    border: none;
+    background: none;
+    cursor: pointer;
+    font-size: 1.2rem;
+    color: #555;
+  }
+}
+
+.admin-div {
+  width: 100%;
+  height: 300px;
+  background: #d6e1ee;
+  margin-top: 20px;
+  border-radius: 10px;
+  padding: 20px 30px;
+}
+
+.icon-div {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: row;
+
+  img {
+    border-radius: 50px;
+    margin-left: 30px;
+  }
+}
+
+.mem-dash-div {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  margin-top: 10px;
+  padding-left: 30px;
+  padding-right: 30px;
+
+  .first-div {
+    width: 47%;
+    height: 100%;
+
+    .benefit-div {
+      border: 2px solid var(--primary-color);
+      padding: 20px;
+      border-radius: 10px;
+
+      .g-benefits-div {
+        border-radius: 10px;
+        padding: 20px;
+        box-shadow: rgba(0, 0, 0, 0.02) 0px 1px 3px 0px, rgba(27, 31, 35, 0.15) 0px 0px 0px 1px;
+
+        .benefits {
+          display: flex;
+          align-items: center;
+          justify-content: space-between;
+
+          .circle-div {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-direction: row;
+
+            .circle {
+              width: 10px;
+              height: 10px;
+              background: #0356f1;
+              border-radius: 50px;
+              margin-right: 7px;
+            }
+          }
+        }
+
+        .percent-div {
+          border: 7px solid #282DB0;
+          border-radius: 20px;
+          margin-top: 20px;
+          padding: 20px;
+          background: #f9f9f9;
+
+          h1 {
+            text-align: center;
+            color: #282DB0;
+          }
+        }
+      }
+
+      .sec-g-benefits-div {
+        margin-top: 5%;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 20px 10px;
+
+        .first-half-div {
+          display: flex;
+          flex-direction: row;
+          align-items: center;
+          justify-content: center;
+          background: #022F6645;
+          padding: 10px 15px;
+          border-radius: 20px;
+
+          .img-div {
+            width: 50px;
+            height: 50px;
+            background: #255DA429;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 50px;
+            margin-right: 5px;
+          }
+
+          .text-div {
+            margin-top: 10px;
+          }
+        }
+
+        .sec-half-div {
+          display: flex;
+          flex-direction: row;
+          align-items: center;
+          justify-content: center;
+          background: #0B0F9E45;
+          padding: 10px 15px;
+          border-radius: 20px;
+
+          .img-div {
+            width: 50px;
+            height: 50px;
+            background: #A4A6DF;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 50px;
+            margin-right: 5px;
+          }
+
+          .text-div {
+            margin-top: 10px;
+          }
+        }
+      }
+    }
+
+    .user-list-container {
+      margin: 20px auto;
+
+      .user-list {
+        display: flex;
+        flex-direction: column;
+      }
+
+      .user-card {
+        display: flex;
+        align-items: center;
+        padding: 10px;
+        border-radius: 8px;
+        text-align: left;
+      }
+
+      .user-card img {
+        width: 60px;
+        height: 60px;
+        border-radius: 50%;
+        object-fit: cover;
+        margin-right: 15px;
+      }
+
+      .user-info {
+        display: flex;
+        flex-direction: column;
+      }
+
+      .user-info h3 {
+        margin: 0;
+        font-size: 18px;
+      }
+
+      .user-info p {
+        margin: 5px 0 0;
+        color: #555;
+        font-size: 14px;
+      }
+    }
+  }
+
+  .second-div {
+    width: 47%;
+    height: 100%;
+
+    .event-div {
+      width: 100%;
+      height: 350px;
+      background: #d6e1ee;
+      border-radius: 10px;
+      padding: 20px 30px;
+
+      .chart-container {
+        position: relative;
+        width: 100%;
+        height: 270px;
+        background: #d6e1ee;
+        padding: 20px 40px 40px 60px;
+      }
+
+      /* Y-Axis Labels */
+      .y-axis {
+        position: absolute;
+        left: 20px;
+        top: 20px;
+        bottom: 40px;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+      }
+
+      .y-axis span {
+        font-size: 14px;
+      }
+
+      /* Horizontal Grid Lines */
+      .grid-lines {
+        position: absolute;
+        top: 30px;
+        left: 60px;
+        right: 40px;
+        bottom: 40px;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        pointer-events: none;
+      }
+
+      .grid-line {
+        width: 100%;
+        height: 1px;
+        background-color: var(--black-color);
+        opacity: 0.3;
+      }
+
+      /* Bar Chart Section */
+      .bar-chart {
+        display: flex;
+        justify-content: space-around;
+        align-items: flex-end;
+        height: 100%;
+      }
+
+      .bar {
+        width: 80px;
+        background-color: var(--primary-color);
+        display: flex;
+        justify-content: center;
+        align-items: flex-end;
+        transition: height 0.3s ease-in-out;
+        margin-left: 20px;
+      }
+
+      .bar span {
+        color: #fff;
+        padding: 5px;
+      }
+
+      /* X-Axis Labels */
+      .x-axis {
+        display: flex;
+        justify-content: space-around;
+        margin-top: 10px;
+      }
+
+      .x-axis span {
+        text-align: center;
+        font-size: 14px;
+      }
+    }
+
+    .payment-div {
+      margin-top: 10%;
+      border: 1px solid var(--primary-color);
+      border-radius: 10px;
+      padding: 30px 20px;
+      box-shadow: rgba(0, 0, 0, 0.02) 0px 1px 3px 0px, rgba(27, 31, 35, 0.15) 0px 0px 0px 1px;
+
+      p {
+        margin-bottom: 10%;
+      }
+
+      a {
+        text-decoration: none;
+        color: var(--black-color);
+        font-size: 14px;
+        border: 1px solid var(--black-color);
+        padding: 7px 20px;
+        border-radius: 50px;
+        transition: 0.9s all;
+        cursor: pointer;
+        font-weight: 600;
+      }
+
+      a:hover {
+        background: var(--black-color);
+        color: var(--white-color);
+      }
+    }
+  }
+}

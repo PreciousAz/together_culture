@@ -1,0 +1,52 @@
+
+.ccontainer {
+    overflow: hidden;
+  }
+  
+  .main-div {
+    height: 100vh;
+    padding-bottom: 40px;
+    overflow-y: scroll !important;
+  }
+  
+  .benefits-div {
+    background: var(--main-bg);
+    border-radius: 10px;
+    padding: 30px 30px;
+    margin-bottom: 4%;
+    margin-top: 2%;
+  
+    h2 {
+      border: 1px solid var(--black-color);
+      display: inline;
+      padding: 5px 20px;
+      border-radius: 20px;
+    }
+  }
+.div-card-benefits{
+    width: 100%;
+}
+  .card {
+    background: linear-gradient(to right, #17a2b8, #A2B5CC);
+    color: white;
+    padding: 20px;
+    border-radius: 10px;
+    border: none;
+}
+.card h2 {
+    margin-bottom: 10px;
+    font-size: 24px;
+}
+.card ul {
+    text-align: left;
+    padding: 0;
+    list-style: none;
+}
+.card ul li {
+    background: rgba(255, 255, 255, 0.1);
+    padding: 20px 10px;
+    margin: 5px 0;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+

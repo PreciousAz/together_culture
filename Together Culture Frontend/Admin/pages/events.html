@@ -1,0 +1,151 @@
+<div class="ccontainer main-div">
+    <div class="home-header cd-flex cflex-row cjustify-between calign-center">
+        <div class="search-div cd-flex cflex-row cjustify-between calign-center">
+            <div class="search-bar">
+                <button class="search-button">
+                    <i class="bi bi-search"></i>
+                </button>
+                <input type="text" placeholder="Search..." class="search-input">
+            </div>
+            <a href="" class="cml-4"><i class="bi bi-filter cfs-3 ctext-dark ctext-semibold"></i></a>
+        </div>
+        <div class="icon-div">
+            <a href=""><i class="bi bi-bell cfs-4 ctext-dark"></i></a>
+        </div>
+    </div>
+    <div class="manage-event-div">
+        <h2 class="cfs-4 ctext-semibold ctext-dark">Manage Events</h2>
+        <div class="box-div cd-flex cflex-row cjustify-between calign-center cpr-2 cmt-8">
+            <div class="box">
+                <h3 class="ctext-light cfs-5 ctext-normal">Total Events</h3>
+                <h1 class="cfs-2 ctext-light ctext-semibold cmt-6" id="totalevents">0</h1>
+            </div>
+            <div class="box">
+                <h3 class="ctext-light cfs-5 ctext-normal">Total Completed Events</h3>
+                <h1 class="cfs-2 ctext-light ctext-semibold cmt-6" id="completedevents">0</h1>
+            </div>
+            <div class="box">
+                <h3 class="ctext-light cfs-5 ctext-normal">Total Upcoming Events</h3>
+                <h1 class="cfs-2 ctext-light ctext-semibold cmt-6" id="upcomingevents">0</h1>
+            </div>
+        </div>
+    </div>
+    <div class="add-event-div">
+        <a onclick="openModal()"><i class="bi bi-plus cfs-5"></i>Add New Event</a>
+    </div>
+    <div class="table-div">
+        <table>
+            <thead>
+                <tr>
+                    <th>Event Name</th>
+                    <th>Event Banner</th>
+                    <th>Date Of Event</th>
+                    <th>Time Of Event</th>
+                    <th>Interest</th>
+                    <th>Organizer's Name</th>
+                    <th>Actions</th>
+                </tr>
+            </thead>
+            <tbody id="eventsTableBody">
+                <!-- Dynamic Content Will Be Injected Here -->
+            </tbody>
+        </table>
+    </div>
+</div>
+
+<div class="modal" id="eventModal">
+    <span class="close-btn" onclick="closeModal()">&times;</span>
+    <h2 class="ctext-center cfs-5 ctext-semibold">Event Registration</h2>
+    <form id="eventForm" class="p-4">
+        <!-- Event Name -->
+        <div class="cmb-4">
+            <label class="form-label">Event Name</label>
+            <input type="text" id="eventName" class="form-control">
+            <span class="error" id="eventNameError"></span>
+        </div>
+
+         <!-- Event Desc -->
+         <div class="cmb-4">
+            <label class="form-label">Event Description</label>
+            <input type="text" id="eventDesc" class="form-control">
+            <span class="error" id="eventDescError"></span>
+        </div>
+
+
+        <!-- Organizer's Name -->
+        <div class="cmb-4">
+            <label class="form-label">Organizer's Name</label>
+            <input type="text" id="organizerName" class="form-control">
+            <span class="error" id="organizerNameError"></span>
+        </div>
+
+        <!-- Event Date -->
+        <div class="cmb-4">
+            <label class="form-label">Date of Event</label>
+            <input type="date" id="eventDate" class="form-control">
+            <span class="error" id="eventDateError"></span>
+        </div>
+
+        <!-- Event Time -->
+        <div class="cmb-4">
+            <label class="form-label">Time of Event</label>
+            <input type="time" id="eventTime" class="form-control">
+            <span class="error" id="eventTimeError"></span>
+        </div>
+
+        <!-- Interest Dropdown -->
+        <div class="cmb-4">
+            <label class="form-label">Interest</label>
+            <select id="interest">
+                <option value="">Select Interest</option>
+                <option value="Caring">Caring</option>
+                <option value="Sharing">Sharing</option>
+                <option value="Experiencing">Experiencing</option>
+                <option value="Working">Working</option>
+            </select>
+            <span class="error" id="interestError"></span>
+        </div>
+
+          <!-- Benefits Dropdown -->
+          <div class="cmb-4">
+            <label class="form-label">Benefits</label>
+            <select id="benefit">
+                <option value="">Select Benefit</option>
+                <option value="Resource">Resource Library</option>
+                <option value="Discount">Discount Programs</option>
+                <option value="Impact">Impact Measurement Tools</option>
+                <option value="Mentorship">Mentorship</option>
+                <option value="Creative">Access to Creative Workshops</option>
+                <option value="Community">Community Market</option>
+                <option value="Collaborative">Collaborative Projects</option>
+                <option value="Tools">Tools Lending Library</option>
+                <option value="Professional">Professional Development Fund</option>
+                <option value="Coworking">Coworking space credits</option>
+            </select>
+            <span class="error" id="benefitError"></span>
+        </div>
+
+        <!-- Event Image Upload -->
+        <div class="cmb-7">
+            <label class="form-label">Event Image</label>
+            <input type="file" id="eventImage" class="form-control" accept="image/*">
+            <span class="error" id="eventImageError"></span>
+        </div>
+        <!-- Submit Button -->
+        <button type="submit" class="btn-custom cw-100">
+            <span class="btn-text">Register Event</span>
+            <span class="spinner"></span>
+        </button>
+
+    </form>
+</div>
+<dialog id="popupDialog">
+    <div class="dialog-content">
+      <h3>Culture</h3>
+      <p id="dialogText">This is a popup.</p>
+      <div class="dialog-buttons">
+        <button id="okButton" class="ok-btn">OK</button>
+        <button id="closeButton" class="close-btn">Cancel</button>
+      </div>
+    </div>
+  </dialog>
